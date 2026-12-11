@@ -1,0 +1,60 @@
+{
+  "offers": [
+    {
+      "code": "SKYPPY25",
+      "title": "Flat ₹25 off city rides",
+      "description": "Valid on Auto and Cab rides across Bengaluru.",
+      "discountAmount": 25,
+      "minFare": 100,
+      "validUntil": "31 Dec 2026"
+    },
+    {
+      "code": "BLRCOMMUTE",
+      "title": "Save ₹40 on tech park trips",
+      "description": "Applies automatically to rides over ₹180.",
+      "discountAmount": 40,
+      "minFare": 180,
+      "validUntil": "31 Dec 2026"
+    },
+    {
+      "code": "QUICKBIKE",
+      "title": "₹15 off express Bike rides",
+      "description": "Beat Outer Ring Road traffic for less.",
+      "discountAmount": 15,
+      "minFare": 60,
+      "validUntil": "31 Dec 2026"
+    }
+  ],
+  "pastTrips": [
+    {
+      "id": "TRP-8492",
+      "pickup": "Indiranagar, Bengaluru",
+      "destination": "MG Road, Bengaluru",
+      "vehicleName": "Auto",
+      "fare": 95,
+      "dateLabel": "Yesterday · 6:40 PM",
+      "status": "Completed",
+      "distanceKm": 6.4
+    },
+    {
+      "id": "TRP-8410",
+      "pickup": "Whitefield, Bengaluru",
+      "destination": "Koramangala, Bengaluru",
+      "vehicleName": "Cab",
+      "fare": 245,
+      "dateLabel": "Dec 08 · 9:15 AM",
+      "status": "Completed",
+      "distanceKm": 16.2
+    },
+    {
+      "id": "TRP-8355",
+      "pickup": "Cubbon Park, Bengaluru",
+      "destination": "Orion Mall, Bengaluru",
+      "vehicleName": "Bike",
+      "fare": 68,
+      "dateLabel": "Dec 04 · 2:20 PM",
+      "status": "Completed",
+      "distanceKm": 7.8
+    }
+  ]
+}

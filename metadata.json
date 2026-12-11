@@ -1,0 +1,6 @@
+{
+  "name": "Skyppy",
+  "description": "Skyppy — Modern ride-booking web application. Your journey, our priority.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

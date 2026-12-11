@@ -1,0 +1,82 @@
+[
+  {
+    "id": "loc-whitefield",
+    "name": "Whitefield",
+    "area": "ITPL Main Road, East Bengaluru",
+    "fullAddress": "Whitefield, Bengaluru",
+    "category": "hub",
+    "coords": { "x": 84, "y": 46 }
+  },
+  {
+    "id": "loc-mg-road",
+    "name": "MG Road",
+    "area": "Central Business District, Metro Station",
+    "fullAddress": "MG Road, Bengaluru",
+    "category": "recent",
+    "coords": { "x": 45, "y": 50 }
+  },
+  {
+    "id": "loc-indiranagar",
+    "name": "Indiranagar",
+    "area": "100 Feet Road, HAL 2nd Stage",
+    "fullAddress": "Indiranagar, Bengaluru",
+    "category": "recent",
+    "coords": { "x": 62, "y": 52 }
+  },
+  {
+    "id": "loc-koramangala",
+    "name": "Koramangala",
+    "area": "4th Block, Sony World Signal",
+    "fullAddress": "Koramangala, Bengaluru",
+    "category": "recent",
+    "coords": { "x": 58, "y": 72 }
+  },
+  {
+    "id": "loc-airport",
+    "name": "Bengaluru Airport",
+    "area": "Kempegowda International Airport (BLR)",
+    "fullAddress": "Bengaluru Airport, Devanahalli",
+    "category": "popular",
+    "coords": { "x": 60, "y": 14 }
+  },
+  {
+    "id": "loc-cubbon-park",
+    "name": "Cubbon Park",
+    "area": "Kasturba Road, Sampangi Rama Nagar",
+    "fullAddress": "Cubbon Park, Bengaluru",
+    "category": "popular",
+    "coords": { "x": 38, "y": 48 }
+  },
+  {
+    "id": "loc-orion-mall",
+    "name": "Orion Mall",
+    "area": "Brigade Gateway, Rajajinagar",
+    "fullAddress": "Orion Mall, Bengaluru",
+    "category": "popular",
+    "coords": { "x": 20, "y": 32 }
+  },
+  {
+    "id": "loc-hsr",
+    "name": "HSR Layout",
+    "area": "27th Main Road, Sector 1",
+    "fullAddress": "HSR Layout, Bengaluru",
+    "category": "hub",
+    "coords": { "x": 64, "y": 82 }
+  },
+  {
+    "id": "loc-jayanagar",
+    "name": "Jayanagar",
+    "area": "4th Block Shopping Complex",
+    "fullAddress": "Jayanagar, Bengaluru",
+    "category": "hub",
+    "coords": { "x": 38, "y": 75 }
+  },
+  {
+    "id": "loc-ecity",
+    "name": "Electronic City",
+    "area": "Phase 1, Hosur Road",
+    "fullAddress": "Electronic City, Bengaluru",
+    "category": "hub",
+    "coords": { "x": 74, "y": 90 }
+  }
+]

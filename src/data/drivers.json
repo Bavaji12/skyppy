@@ -1,0 +1,44 @@
+[
+  {
+    "id": "drv-001",
+    "name": "Rahul Kumar",
+    "rating": 4.8,
+    "totalTrips": 1420,
+    "vehicle": "Hyundai i10",
+    "vehicleCategory": "cab",
+    "registrationNumber": "KA 03 MN 4521",
+    "etaMinutes": 4,
+    "phoneMasked": "+91 98450 •••21",
+    "avatarUrl": "/src/assets/images/driver_rahul_1797001864813.jpg",
+    "verified": true,
+    "languages": ["English", "Kannada", "Hindi"]
+  },
+  {
+    "id": "drv-002",
+    "name": "Karthik Gowda",
+    "rating": 4.9,
+    "totalTrips": 980,
+    "vehicle": "Bajaj RE Auto",
+    "vehicleCategory": "auto",
+    "registrationNumber": "KA 05 AK 7714",
+    "etaMinutes": 4,
+    "phoneMasked": "+91 99012 •••14",
+    "avatarUrl": "/src/assets/images/driver_rahul_1797001864813.jpg",
+    "verified": true,
+    "languages": ["Kannada", "English"]
+  },
+  {
+    "id": "drv-003",
+    "name": "Arjun Nair",
+    "rating": 4.7,
+    "totalTrips": 640,
+    "vehicle": "TVS Apache RTR",
+    "vehicleCategory": "bike",
+    "registrationNumber": "KA 01 JQ 3109",
+    "etaMinutes": 3,
+    "phoneMasked": "+91 97411 •••09",
+    "avatarUrl": "/src/assets/images/driver_rahul_1797001864813.jpg",
+    "verified": true,
+    "languages": ["English", "Malayalam", "Kannada"]
+  }
+]

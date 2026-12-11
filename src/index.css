@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy: #14213D;
+  --color-sky-brand: #38BDF8;
+  --color-orange-brand: #FF8A3D;
+  --color-surface-bg: #F7F9FC;
+  --color-ink: #172033;
+  --color-muted: #64748B;
+  --color-border-hair: #E5EAF1;
+  --color-success: #16A34A;
+  --color-danger: #DC2626;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F9FC;
+    color: #172033;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes skyppy-radar {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.75;
+  }
+  75% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes skyppy-dash {
+  to {
+    stroke-dashoffset: -32;
+  }
+}
+
+.animate-skyppy-radar {
+  animation: skyppy-radar 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-skyppy-radar-delayed {
+  animation: skyppy-radar 2s cubic-bezier(0.16, 1, 0.3, 1) 0.75s infinite;
+}
+
+.animate-route-dash {
+  animation: skyppy-dash 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-skyppy-radar,
+  .animate-skyppy-radar-delayed,
+  .animate-route-dash {
+    animation: none;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}

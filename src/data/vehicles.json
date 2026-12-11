@@ -1,0 +1,47 @@
+[
+  {
+    "id": "bike",
+    "name": "Bike",
+    "subtitle": "Solo Express",
+    "description": "Quick and affordable.",
+    "baseFare": 25,
+    "perKmRate": 3.25,
+    "defaultFare": 85,
+    "arrivalMinutes": 3,
+    "capacity": 1,
+    "capacityLabel": "1 passenger",
+    "badgeText": "Fastest pickup",
+    "iconKey": "bike",
+    "vehicleModelHint": "Honda Activa / TVS Jupiter"
+  },
+  {
+    "id": "auto",
+    "name": "Auto",
+    "subtitle": "City Standard",
+    "description": "Comfortable city travel.",
+    "baseFare": 35,
+    "perKmRate": 5.95,
+    "defaultFare": 145,
+    "arrivalMinutes": 5,
+    "capacity": 3,
+    "capacityLabel": "3 passengers",
+    "badgeText": "Most popular",
+    "iconKey": "auto",
+    "vehicleModelHint": "Bajaj RE Compact"
+  },
+  {
+    "id": "cab",
+    "name": "Cab",
+    "subtitle": "AC Hatchback",
+    "description": "Comfortable premium ride.",
+    "baseFare": 55,
+    "perKmRate": 8.92,
+    "defaultFare": 220,
+    "arrivalMinutes": 7,
+    "capacity": 4,
+    "capacityLabel": "4 passengers",
+    "badgeText": "AC comfort",
+    "iconKey": "cab",
+    "vehicleModelHint": "Hyundai i10 / Maruti Swift"
+  }
+]
